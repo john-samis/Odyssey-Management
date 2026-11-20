@@ -1,4 +1,4 @@
 # Uses HTTP Protocol Redirects Status Code (302)
 # Destination URL to the Latest Attendance Form
-/form https://docs.google.com/forms/d/e/1FAIpQLSe4PwH9OEUnNSsbplBSlZeW1vdt_fovXgmHExskeDZGEtK_GA/viewform 302
-/form/ https://docs.google.com/forms/d/e/1FAIpQLSe4PwH9OEUnNSsbplBSlZeW1vdt_fovXgmHExskeDZGEtK_GA/viewform 302
+/form https://docs.google.com/forms/d/e/1FAIpQLSfplWSP0Zvezq5KIoIKUVsPW9bc_mUFqsSG47Pog8lZ9hvsjg/viewform 302
+/form/ https://docs.google.com/forms/d/e/1FAIpQLSfplWSP0Zvezq5KIoIKUVsPW9bc_mUFqsSG47Pog8lZ9hvsjg/viewform 302
